@@ -7,12 +7,14 @@ In its current iteration in the player's step event, when the run button is bein
 		}`
 This sets the holding variable to the instance ID of the object within the grab box. An issue to resolve later is when there are multiple objects that the grab box can potentially collide with.
 Upon release, the following code is performed:
+
 `if(holding != noone)
 		{
 			holding.vx += vx;
 			holding.isHeld=false;
 			holding=noone;	
 		}`
+
 
 In its current iteration, the object the player is holding directly inherits the player's current X Velocity and the object in question has its isHeld variable set to false before setting the player's holding variable to noone.
 At the end of the player step event AFTER the player has updated their location, the object they are holding then follows:
